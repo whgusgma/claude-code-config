@@ -1,0 +1,29 @@
+# Credentials and tokens
+.credentials.json
+.omc-config.json
+settings.local.json
+
+# Session/runtime data
+history.jsonl
+.session-stats.json
+stats-cache.json
+
+# Dynamic directories
+projects/
+tasks/
+teams/
+debug/
+file-history/
+session-env/
+shell-snapshots/
+telemetry/
+backups/
+cache/
+paste-cache/
+plugins/
+todos/
+hud/
+
+# OS
+.DS_Store
+Thumbs.db
